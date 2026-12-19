@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Current Topics – Haonan Liu’s Personal Page</title>
+    <title>Research – Haonan Liu’s Personal Page</title>
     <meta
       name="description"
-      content="Current and previous research topics of Haonan Liu."
+      content="Polymer research by Haonan Liu: dielectric spectroscopy, AFM nanomechanics, high-pressure photophysics and early work on self-assembly."
     />
 
     <link rel="canonical" href="https://h-ryu.com/profile/current_topic/" />
 
-    <!-- Self-contained theme (shared with Home/Tools) -->
+    
     <style>
       :root { --bg:#f5f6fa; --card:#fff; --text:#20242a; --muted:#5c6270;
         --border:#e6e9ef; --shadow:0 8px 24px rgba(23,31,56,.08); --radius:16px;
@@ -202,10 +202,10 @@
       .section-title { margin:0 0 16px; color:var(--accent); font-weight:800; line-height:1.35; }
       h1.section-title { font-size:1.9rem; }
       h2.section-title { font-size:1.25rem; }
-      .bullets { margin:0; padding-left:1.2em; }
-      .bullets li { padding-left:4px; line-height:1.7; overflow-wrap:anywhere; }
-      .bullets li + li { margin-top:14px; }
-      .bullets li::marker { color:var(--primary); }
+
+
+
+
       .nav a.section-active { background:rgba(74,144,226,.12); color:var(--accent); font-weight:600; }
       #content { scroll-margin-top:130px; }
       @media (max-width:600px) {
@@ -213,25 +213,51 @@
         #content { scroll-margin-top:16px; }
       }
 
+    
+
+      .jump,.study a,.more a {font-weight:600}
+      .pair {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:18px}
+      .study {display:flex;flex-direction:column;align-items:flex-start}
+      .study svg {width:100%;height:auto;color:var(--ink);background:color-mix(in srgb,var(--ink) 6%,white);border-radius:12px}
+      .study h3 {text-wrap:balance;margin:15px 0 5px;color:var(--ink);font-size:1.24rem;line-height:1.35}
+      .study p {margin:0 0 12px}
+      .study a {margin-top:auto;color:var(--ink)}
+      #timeline {scroll-margin-top:150px}
+      #timeline p {margin:-6px 0 16px;color:var(--muted)}
+      .filters {display:none;flex-wrap:wrap;gap:7px;margin:16px 0 24px}
+      .js .filters,.more {display:flex}
+      .filters button {background:white;color:var(--accent);font:inherit;font-size:.91rem;padding:7px 14px;border:1px solid var(--border);border-radius:24px;cursor:pointer}
+      .filters button[aria-pressed=true],.filters button:hover {background:var(--accent);color:white}
+      .period:not([hidden]) {display:grid;grid-template-columns:92px minmax(0,1fr)}
+      .period h3 {font-size:1.28rem;color:var(--accent);margin:0;line-height:26px;font-variant-numeric:tabular-nums}
+      .period>div {border-left:2px solid #d6dfef;padding:0 0 10px 26px}
+      .period article {position:relative;padding-bottom:20px;overflow-wrap:anywhere}
+      .period article:before {content:"";position:absolute;width:12px;height:12px;left:-33px;top:7px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 4px white}
+      .period strong {color:var(--ink);font-size:.77rem;letter-spacing:.09em;text-transform:uppercase}
+      .period h4 {font-size:1.04rem;line-height:1.45;margin:2px 0;font-weight:600}
+      .period a {font-size:.9rem}
+      .more {gap:22px;flex-wrap:wrap;border-top:1px solid var(--border);padding-top:18px}
+      @media(max-width:900px){.pair{grid-template-columns:1fr;gap:26px}.period:not([hidden]){grid-template-columns:56px minmax(0,1fr)}.period h3{font-size:1rem}.period>div{padding-left:17px}.period article:before{left:-24px}#timeline{scroll-margin-top:20px}.study svg{min-height:115px}}
+      @media print {.filters,.jump,.js .filters{display:none}.period[hidden]{display:block}.period article[hidden]{display:block}.study,.period article{break-inside:avoid}}
     </style>
 
     <link
       rel="icon"
-      href="/wp-content/uploads/2022/09/cropped-avatar-32x32.png"
+      href="https://h-ryu.com/wp-content/uploads/2022/09/cropped-avatar-32x32.png"
       sizes="32x32"
     />
     <link
       rel="apple-touch-icon"
-      href="/wp-content/uploads/2022/09/cropped-avatar-180x180.png"
+      href="https://h-ryu.com/wp-content/uploads/2022/09/cropped-avatar-180x180.png"
     />
   </head>
   <body>
     <a class="skip-link" href="#content">Skip to main content</a>
-    <!-- Header -->
+    
     <header class="site-header">
       <div class="header-inner">
         <div class="brand">
-          <a class="title" href="/">Haonan Liu’s Personal Page</a>
+          <a class="title" href="https://h-ryu.com/">Haonan Liu’s Personal Page</a>
           <div class="desc">
             Ph.D., Assistant Professor, Institute of Science Tokyo
           </div>
@@ -239,67 +265,90 @@
 
         <nav class="nav" aria-label="Main navigation">
           <ul>
-            <li><a href="/">Home</a></li>
+            <li><a href="https://h-ryu.com/">Home</a></li>
             <li>
-              <a href="/profile/" class="section-active">Profile</a>
+              <a href="https://h-ryu.com/profile/" class="section-active">Profile</a>
               <button class="submenu-toggle" type="button" aria-label="Toggle profile links" aria-expanded="true" aria-controls="profile-submenu"></button>
               <ul class="submenu" id="profile-submenu">
-                <li><a href="/profile/current_topic/" aria-current="page">Current Topics</a></li>
-                <li><a href="/profile/publication/">Publications</a></li>
-                <li><a href="/profile/presentation/">Presentations</a></li>
-                <li><a href="/profile/patent/">Patents</a></li>
+                <li><a href="https://h-ryu.com/profile/current_topic/" aria-current="page">Current Topics</a></li>
+                <li><a href="https://h-ryu.com/profile/publication/">Publications</a></li>
+                <li><a href="https://h-ryu.com/profile/presentation/">Presentations</a></li>
+                <li><a href="https://h-ryu.com/profile/patent/">Patents</a></li>
               </ul>
             </li>
-            <li><a href="/category/posts/">Posts</a></li>
-            <li><a href="/links/">Links</a></li>
-            <li><a href="/tools/">Tools</a></li>
+            <li><a href="https://h-ryu.com/category/posts/">Posts</a></li>
+            <li><a href="https://h-ryu.com/links/">Links</a></li>
+            <li><a href="https://h-ryu.com/tools/">Tools</a></li>
           </ul>
         </nav>
       </div>
     </header>
 
-    <!-- Main -->
+    
     <main class="container" id="content" tabindex="-1">
-      <section class="card">
-        <h1 class="section-title">Current Topics</h1>
-        <ul class="bullets">
-          <li>
-            Wideband Dielectric Property Evaluation of Polyimides for 5G/6G
-            Communication
-          </li>
-          <li>
-            High-Pressure Optical Property Evaluation of Heavy Atom-Containing
-            Polyimides
-          </li>
-        </ul>
-      </section>
+<section class="card">
+<h1 class="section-title">Research Topics</h1>
 
-      <section class="card">
-        <h2 class="section-title">Previous Topics</h2>
-        <ul class="bullets">
-          <li>
-            Visualization of Morphology and Stress Distribution in Soft
-            Materials
-          </li>
-          <li>Shape Memory Properties of Hydrogels</li>
-        </ul>
-      </section>
-    </main>
+<a class="jump" href="#timeline">Explore the research timeline ↓</a>
+<div class="pair"><article class="study" style="--ink:#215caa">
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A wave can emerge weaker and delayed after passing through a polymer film." viewBox="0 0 400 190" stroke-linecap="round" stroke-linejoin="round"><path d="M16 99H384" stroke="#9cb5cf" stroke-dasharray="4 5"/><path d="M18 99.0L19 94.3L20 89.7L21 85.2L22 80.9L23 76.8L24 73.1L25 69.8L26 66.9L27 64.5L28 62.5L29 61.1L30 60.3L31 60.0L32 60.3L33 61.1L34 62.5L35 64.5L36 66.9L37 69.8L38 73.1L39 76.8L40 80.9L41 85.2L42 89.7L43 94.3L44 99.0L45 103.7L46 108.3L47 112.8L48 117.1L49 121.2L50 124.9L51 128.2L52 131.1L53 133.5L54 135.5L55 136.9L56 137.7L57 138.0L58 137.7L59 136.9L60 135.5L61 133.5L62 131.1L63 128.2L64 124.9L65 121.2L66 117.1L67 112.8L68 108.3L69 103.7L70 99.0L71 94.3L72 89.7L73 85.2L74 80.9L75 76.8L76 73.1L77 69.8L78 66.9L79 64.5L80 62.5L81 61.1L82 60.3L83 60.0L84 60.3L85 61.1L86 62.5L87 64.5L88 66.9L89 69.8L90 73.1L91 76.8L92 80.9L93 85.2L94 89.7L95 94.3L96 99.0L97 103.7L98 108.3L99 112.8L100 117.1L101 121.2L102 124.9L103 128.2L104 131.1L105 133.5L106 135.5L107 136.9L108 137.7L109 138.0L110 137.7L111 136.9L112 135.5L113 133.5L114 131.1L115 128.2L116 124.9L117 121.2L118 117.1L119 112.8L120 108.3L121 103.7L122 99.0L123 94.3L124 89.7L125 85.2L126 80.9L127 76.8L128 73.1L129 69.8L130 66.9L131 64.5L132 62.5L133 61.1L134 60.3L135 60.0L136 60.3L137 61.1L138 62.5L139 64.5L140 66.9L141 69.8L142 73.1L143 76.8L144 80.9L145 85.2L146 89.7L147 94.3L148 99.0L149 103.7L150 108.3L151 112.8L152 117.1L153 121.2L154 124.9L155 128.2L156 131.1L157 133.5L158 135.5L159 136.9L160 137.7" stroke="#19589f" stroke-width="3.4" fill="none"/><path d="M240 115.9L241 114.8L242 113.4L243 111.8L244 110.0L245 108.0L246 106.0L247 103.8L248 101.5L249 99.2L250 96.9L251 94.7L252 92.5L253 90.4L254 88.4L255 86.6L256 84.9L257 83.5L258 82.3L259 81.3L260 80.6L261 80.2L262 80.0L263 80.1L264 80.5L265 81.2L266 82.1L267 83.2L268 84.6L269 86.2L270 88.0L271 90.0L272 92.0L273 94.2L274 96.5L275 98.8L276 101.1L277 103.3L278 105.5L279 107.6L280 109.6L281 111.4L282 113.1L283 114.5L284 115.7L285 116.7L286 117.4L287 117.8L288 118.0L289 117.9L290 117.5L291 116.8L292 115.9L293 114.8L294 113.4L295 111.8L296 110.0L297 108.0L298 106.0L299 103.8L300 101.5L301 99.2L302 96.9L303 94.7L304 92.5L305 90.4L306 88.4L307 86.6L308 84.9L309 83.5L310 82.3L311 81.3L312 80.6L313 80.2L314 80.0L315 80.1L316 80.5L317 81.2L318 82.1L319 83.2L320 84.6L321 86.2L322 88.0L323 90.0L324 92.0L325 94.2L326 96.5L327 98.8L328 101.1L329 103.3L330 105.5L331 107.6L332 109.6L333 111.4L334 113.1L335 114.5L336 115.7L337 116.7L338 117.4L339 117.8L340 118.0L341 117.9L342 117.5L343 116.8L344 115.9L345 114.8L346 113.4L347 111.8L348 110.0L349 108.0L350 106.0L351 103.8L352 101.5L353 99.2L354 96.9L355 94.7L356 92.5L357 90.4L358 88.4L359 86.6L360 84.9L361 83.5L362 82.3L363 81.3L364 80.6L365 80.2L366 80.0L367 80.1L368 80.5L369 81.2L370 82.1L371 83.2L372 84.6L373 86.2L374 88.0L375 90.0L376 92.0L377 94.2L378 96.5L379 98.8L380 101.1L381 103.3L382 105.5" stroke="#19589f" stroke-width="3.4" fill="none"/><path d="M173 60L209 40L227 49V131L191 151L173 142Z" stroke="#19589f" stroke-width="1.7" fill="#bddbfb"/><path d="M173 60L191 69L227 49M191 69V151" stroke="#19589f" stroke-width="1.5" fill="none"/><path d="M50 36H126l-8-6m8 6-8 6M274 36H350l-8-6m8 6-8 6" stroke="#19589f" stroke-width="1.7" fill="none"/></svg><h3>High-Frequency Dielectric Properties of Polyimides</h3><p>Broadband dielectric measurements (10–330 GHz) characterize the effects of molecular structure and moisture uptake on dielectric dispersion and loss in aromatic polyimides. Terahertz absorption spectroscopy (1–10 THz) probes the molecular vibrations that may contribute to dielectric loss.</p><a href="https://doi.org/10.1063/5.0205692">25–330 GHz dielectric measurements ↗</a></article>
+<article class="study" style="--ink:#08776e">
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An AFM cantilever probes the same elastomer region before and during uniaxial stretching." viewBox="0 0 400 190" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(96 0)">
+<text x="0" y="27" fill="#263951" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">Unstretched</text>
+<g stroke="#145a57" stroke-width="1.8"><path fill="#9bceca" d="M-26 65L56 42L65 47L-17 71Z"/><path fill="#579e99" d="M-17 71L65 47V56L-17 80Z"/><path fill="#357a78" d="M-26 65L-17 71V80L-26 74Z"/><path fill="#27595e" d="M-11 78L0 106L12 72Z"/></g>
+<g transform="translate(0 106) scale(1 1)">
+<rect x="-54" width="108" height="55" rx="6" fill="#c5e9df" stroke="#08695e" stroke-width="1.6"/>
+<ellipse cx="-35" cy="16" rx="10" ry="8" fill="#08695e"/><ellipse cx="0" cy="12" rx="10" ry="8" fill="#65b7a8"/><ellipse cx="34" cy="18" rx="10" ry="8" fill="#08695e"/><ellipse cx="-20" cy="39" rx="10" ry="8" fill="#65b7a8"/><ellipse cx="19" cy="41" rx="10" ry="8" fill="#65b7a8"/>
+<path d="M-35 16L34 18" stroke="white" stroke-width="1.7" stroke-dasharray="4 3"/><circle cx="-35" cy="16" r="3" fill="white"/><circle cx="34" cy="18" r="3" fill="white"/></g>
+</g><g transform="translate(289 0)">
+<text x="0" y="27" fill="#263951" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">Under tension</text>
+<g stroke="#145a57" stroke-width="1.8"><path fill="#9bceca" d="M-26 65L56 42L65 47L-17 71Z"/><path fill="#579e99" d="M-17 71L65 47V56L-17 80Z"/><path fill="#357a78" d="M-26 65L-17 71V80L-26 74Z"/><path fill="#27595e" d="M-11 78L0 106L12 72Z"/></g>
+<g transform="translate(0 106) scale(1.38 .84)">
+<rect x="-54" width="108" height="55" rx="6" fill="#c5e9df" stroke="#08695e" stroke-width="1.6"/>
+<ellipse cx="-35" cy="16" rx="8" ry="8" fill="#08695e"/><ellipse cx="0" cy="12" rx="8" ry="8" fill="#65b7a8"/><ellipse cx="34" cy="18" rx="8" ry="8" fill="#08695e"/><ellipse cx="-20" cy="39" rx="8" ry="8" fill="#65b7a8"/><ellipse cx="19" cy="41" rx="8" ry="8" fill="#65b7a8"/>
+<path d="M-35 16L34 18" stroke="white" stroke-width="1.7" stroke-dasharray="4 3"/><circle cx="-35" cy="16" r="3" fill="white"/><circle cx="34" cy="18" r="3" fill="white"/></g>
+<path d="M-79 129H-103l7-6m-7 6 7 6M79 129H103l-7-6m7 6-7 6" stroke="#08695e" stroke-width="2.6" fill="none"/></g></svg><h3>In Situ AFM Nanomechanics of Elastomers</h3><p>In situ atomic force microscopy (AFM) tracks changes in domain morphology and local stiffness during uniaxial stretching. Combining nanomechanical maps with local strain analysis reveals how stress networks develop in thermoplastic elastomers.</p><a href="https://doi.org/10.1002/pol.20220345">Nanoscale strain and stress mapping ↗</a></article>
+<article class="study" style="--ink:#7846a3">
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ultraviolet light travels vertically through two diamonds. A polyimide sample glows more brightly under pressure." viewBox="0 0 400 190" stroke-linecap="round" stroke-linejoin="round"><defs><radialGradient id="glow"><stop stop-color="#fff9ac"/><stop offset=".45" stop-color="#ffbd25" stop-opacity=".85"/><stop offset="1" stop-color="#ffb52b" stop-opacity="0"/></radialGradient></defs><g transform="translate(104 0)"><text x="0" y="30" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="500" fill="#263951">Low pressure</text><path d="M-53 66L-42 55H42L53 66L19 96H-19Z" stroke="#694294" stroke-width="1.6" fill="#dfd3f7"/><path d="M-53 66H53M-42 55L-23 66L-12 96M42 55L23 66L12 96" stroke="#a28ac8" stroke-width="1.2" fill="none"/><g transform="translate(0 206) scale(1 -1)"><path d="M-53 66L-42 55H42L53 66L19 96H-19Z" stroke="#694294" stroke-width="1.6" fill="#dfd3f7"/><path d="M-53 66H53M-42 55L-23 66L-12 96M42 55L23 66L12 96" stroke="#a28ac8" stroke-width="1.2" fill="none"/></g><path d="M0 40V166" stroke="#9259ed" stroke-width="6" opacity=".55"/><path d="M-5 160L0 168L5 160" stroke="#694294" stroke-width="2" fill="none"/><rect x="-21" y="97" width="42" height="12" rx="3" fill="#ddb47b"/><ellipse cy="103" rx="20" ry="10" fill="url(#glow)" opacity="0.45"/></g><g transform="translate(296 0)"><text x="0" y="30" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="500" fill="#263951">Under pressure</text><path d="M-53 66L-42 55H42L53 66L19 96H-19Z" stroke="#694294" stroke-width="1.6" fill="#dfd3f7"/><path d="M-53 66H53M-42 55L-23 66L-12 96M42 55L23 66L12 96" stroke="#a28ac8" stroke-width="1.2" fill="none"/><g transform="translate(0 206) scale(1 -1)"><path d="M-53 66L-42 55H42L53 66L19 96H-19Z" stroke="#694294" stroke-width="1.6" fill="#dfd3f7"/><path d="M-53 66H53M-42 55L-23 66L-12 96M42 55L23 66L12 96" stroke="#a28ac8" stroke-width="1.2" fill="none"/></g><path d="M0 40V166" stroke="#9259ed" stroke-width="6" opacity=".55"/><path d="M-5 160L0 168L5 160" stroke="#694294" stroke-width="2" fill="none"/><rect x="-21" y="97" width="42" height="12" rx="3" fill="#ffb626"/><ellipse cy="103" rx="51" ry="33" fill="url(#glow)" opacity="1"/><path d="M-65 57V88l-5-7m5 7 5-7M65 57V88l-5-7m5 7 5-7M-65 149V118l-5 7m5-7 5 7M65 149V118l-5 7m5-7 5 7" stroke="#694294" stroke-width="2.4" fill="none"/></g></svg><h3>High-Pressure Photophysics of Imides and Polyimides</h3><p>Photoluminescence measurements in a diamond anvil cell at pressures up to 8 GPa probe how molecular packing affects fluorescence and phosphorescence. In a brominated polyimide, room-temperature phosphorescence increased with pressure up to 0.9 GPa under 365 nm excitation.</p><a href="https://doi.org/10.1021/acs.jpcb.4c03946">Pressure-enhanced phosphorescence ↗</a></article>
+</div></section>
+<section class="card" id="timeline"><h2 class="section-title">Research Timeline</h2>
+<p>Selected first-author papers and conference presentations, grouped by year.</p>
+<div class="filters" role="group" aria-label="Filter research by topic"><button type="button" data-filter="-1" aria-pressed="true">All topics</button><button type="button" data-filter="0" aria-pressed="false">Dielectrics</button><button type="button" data-filter="1" aria-pressed="false">Photophysics</button><button type="button" data-filter="2" aria-pressed="false">AFM</button><button type="button" data-filter="3" aria-pressed="false">Self-assembly</button></div>
+<div id="records" aria-live="polite">
+<section class="period"><h3>2026</h3><div><article data-field="0" style="--ink:#215caa"><strong>Dielectrics</strong><h4>Mechanisms of high-frequency dielectric response in polyimides</h4><a href="https://www.insulation.org.cn/thesisDetails#10.16790/j.cnki.1009-9239.im.2026.06.005&amp;lang=zh">Paper · 10.16790/j.cnki.1009-9239.im.2026.06.005 ↗</a></article><article data-field="0" style="--ink:#215caa"><strong>Dielectrics</strong><h4>Structure and dielectric dissipation in polyimides across GHz–THz frequencies</h4><a href="https://h-ryu.com/profile/presentation/#y2026">PP2026 · Lanzhou ↗</a></article><article data-field="0" style="--ink:#215caa"><strong>Dielectrics</strong><h4>Terahertz absorption of polyimides at 1–10 THz</h4><a href="https://h-ryu.com/profile/presentation/#y2026">IPIC-26 · Guangzhou ↗</a></article><article data-field="2" style="--ink:#08776e"><strong>AFM</strong><h4>Segment sequence effects in adamantyl-containing thermoplastic elastomers</h4><a href="https://h-ryu.com/profile/presentation/#y2026">PP2026 · Lanzhou ↗</a></article></div></section>
+<section class="period"><h3>2025</h3><div><article data-field="0" style="--ink:#215caa"><strong>Dielectrics</strong><h4>Frequency and humidity dependence of highly fluorinated polyimides at 10–330 GHz</h4><a href="https://h-ryu.com/profile/presentation/#y2025">WCCE12 · Beijing ↗</a></article>
 
-    <!-- Footer -->
+</div></section>
+<section class="period"><h3>2024</h3><div><article data-field="0" style="--ink:#215caa"><strong>Dielectrics</strong><h4>Frequency-dependent dielectric properties of aromatic polyimides, 25–330 GHz</h4><a href="https://doi.org/10.1063/5.0205692">Paper · 10.1063/5.0205692 ↗</a></article>
+<article data-field="1" style="--ink:#7846a3"><strong>Photophysics</strong><h4>Pressure-enhanced room-temperature phosphorescence in heavy-halogen-containing imides and polyimides</h4><a href="https://doi.org/10.1021/acs.jpcb.4c03946">Paper · 10.1021/acs.jpcb.4c03946 ↗</a></article>
+</div></section>
+<section class="period"><h3>2023</h3><div><article data-field="1" style="--ink:#7846a3"><strong>Photophysics</strong><h4>How photoexcitation and pressure change the structure and optical properties of thianthrene-containing imides and polyimides</h4><a href="https://h-ryu.com/profile/presentation/#y2023">72nd SPSJ Symposium · Kagawa ↗</a></article>
+</div></section>
+<section class="period"><h3>2022</h3><div><article data-field="2" style="--ink:#08776e"><strong>AFM</strong><h4>Combining AFM and Delaunay triangulation to map strain and stress</h4><a href="https://doi.org/10.1002/pol.20220345">Paper · 10.1002/pol.20220345 ↗</a></article></div></section>
+<section class="period"><h3>2021</h3><div><article data-field="2" style="--ink:#08776e"><strong>AFM</strong><h4>Tracking local strain and stress in polymers during deformation</h4><a href="https://h-ryu.com/profile/presentation/#y2021">ICSPM29 · Online ↗</a></article></div></section>
+<section class="period"><h3>2020</h3><div><article data-field="2" style="--ink:#08776e"><strong>AFM</strong><h4>Dynamic stress networks in a stretched SEBS elastomer</h4><a href="https://doi.org/10.35848/1347-4065/ab948a">Paper · 10.35848/1347-4065/ab948a ↗</a></article>
+</div></section>
+<section class="period"><h3>2019</h3><div><article data-field="2" style="--ink:#08776e"><strong>AFM</strong><h4>Dynamic stress networks in stretched thermoplastic elastomers</h4><a href="https://h-ryu.com/profile/presentation/#y2019">ICSPM27 · Best Poster Award ↗</a></article></div></section>
+<section class="period"><h3>2018</h3><div><article data-field="3" style="--ink:#aa501c"><strong>Self-assembly</strong><h4>Synthesis and self-assembly of vinyl polymers containing tripodal triptycene units</h4><a href="https://h-ryu.com/profile/presentation/#y2018">67th SPSJ Annual Meeting · Nagoya ↗</a></article></div></section></div>
+<div class="more"><a href="https://h-ryu.com/profile/publication/">All publications →</a><a href="https://h-ryu.com/profile/presentation/">All presentations →</a></div>
+</section>
+</main>
+
+    
     <footer class="site-footer">
       <div class="footer-inner">
         <nav class="footer-nav" aria-label="Footer navigation">
           <ul>
-            <li><a href="/">Home</a></li>
-            <li><a href="/profile/">Profile</a></li>
-            <li><a href="/profile/current_topic/" aria-current="page">Current Topics</a></li>
-            <li><a href="/profile/publication/">Publications</a></li>
-            <li><a href="/profile/presentation/">Presentations</a></li>
-            <li><a href="/profile/patent/">Patents</a></li>
-            <li><a href="/category/posts/">Posts</a></li>
-            <li><a href="/links/">Links</a></li>
-            <li><a href="/tools/">Tools</a></li>
+            <li><a href="https://h-ryu.com/">Home</a></li>
+            <li><a href="https://h-ryu.com/profile/">Profile</a></li>
+            <li><a href="https://h-ryu.com/profile/current_topic/" aria-current="page">Current Topics</a></li>
+            <li><a href="https://h-ryu.com/profile/publication/">Publications</a></li>
+            <li><a href="https://h-ryu.com/profile/presentation/">Presentations</a></li>
+            <li><a href="https://h-ryu.com/profile/patent/">Patents</a></li>
+            <li><a href="https://h-ryu.com/category/posts/">Posts</a></li>
+            <li><a href="https://h-ryu.com/links/">Links</a></li>
+            <li><a href="https://h-ryu.com/tools/">Tools</a></li>
           </ul>
         </nav>
         <div class="copyright">
@@ -331,6 +380,17 @@
       group.addEventListener('focusout', event => {
         if (!group.contains(event.relatedTarget)) setMenu(false);
       });
+          const filters = document.querySelectorAll('[data-filter]');
+      filters.forEach(button => button.addEventListener('click', () => {
+        const field = button.dataset.filter;
+        filters.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+        document.querySelectorAll('.period').forEach(period => {
+          period.querySelectorAll('[data-field]').forEach(item => {
+            item.hidden = field !== '-1' && item.dataset.field !== field;
+          });
+          period.hidden = !period.querySelector('[data-field]:not([hidden])');
+        });
+      }));
     </script>
   </body>
 </html>
